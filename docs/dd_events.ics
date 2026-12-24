@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//collective//icalendar//7.3.0//EN
 NAME:Downtown Dallas Events Calendar
 X-WR-CALNAME:Downtown Dallas Events Calendar
-UID:bff3fa64-86cb-490b-90a3-b88b11f6532c
+UID:18f85011-27d3-4053-b5a1-562a4ea92dd9
 BEGIN:VEVENT
 SUMMARY:Swan Lake: Symphony of Lights — Ballet at Wyly Theatre
 DTSTART:20270107T010000Z
 DTEND:20270107T030000Z
-DTSTAMP:20261223T133812Z
-UID:3d58e05e-dc57-4eff-9a42-ee7d454ac446
+DTSTAMP:20261224T134659Z
+UID:06b32a8e-dbac-414b-92ef-9703be473cf7
 DESCRIPTION:The January 6\, 2027\, Dallas performance at Wyly Theatre (240
  0 Flora St.\, Dallas\, TX 75201) sets Tchaikovsky\\'s Swan Lake in a produ
  ction featuring dance\, lighting and illuminated costumes. Starts at... 
@@ -24,8 +24,8 @@ BEGIN:VEVENT
 SUMMARY:Destiny Award Luncheon
 DTSTART:20270401T153000Z
 DTEND:20270401T183000Z
-DTSTAMP:20261223T133812Z
-UID:b00bab6f-3b86-46c9-813a-9b989ecc7632
+DTSTAMP:20261224T134659Z
+UID:6fe62c7d-fbc8-4599-b06c-f040aea9107e
 DESCRIPTION:World-renowned actress Keke Palmer is coming to Dallas for St.
   Philip’s School and Community Center’s annual Destiny Award Luncheon 
  on Thursday\, April 1\, 2027. Held at the Hyatt Regency Dallas\,... 
@@ -37,8 +37,8 @@ BEGIN:VEVENT
 SUMMARY:Throwback NYE at Pegasus City
 DTSTART:20270101T020000Z
 DTEND:20270101T063000Z
-DTSTAMP:20261223T133812Z
-UID:c6ff4d48-3db8-4224-a591-660bc2fa561c
+DTSTAMP:20261224T134659Z
+UID:6490007d-348a-475d-a71d-ad8ecb3272e3
 DESCRIPTION:We\\'re hitting pause and heading back to a simpler time this 
  NYE with a night built for real-life connection and peak nostalgia. Ring i
  n 2027 like it\\'s 1999 with all... 
@@ -53,8 +53,8 @@ BEGIN:VEVENT
 SUMMARY:Gilded in Gold: A Rooftop Celebration into 2027
 DTSTART:20270101T040000Z
 DTEND:20270101T063000Z
-DTSTAMP:20261223T133812Z
-UID:cf662902-2d7f-467c-b3ba-2fe17e586d09
+DTSTAMP:20261224T134659Z
+UID:d651d397-63f1-487c-ac50-7b940d122df7
 DESCRIPTION:Gatsby-inspired NYE with champagne\, elevated bites\, DJ\, and
   skyline fireworks from our Uptown Terrace rooftop. Limited tickets. Join 
  us at Omni Dallas Hotel’s Uptown Terrace Pool Bar & Grill for... 
@@ -70,8 +70,8 @@ BEGIN:VEVENT
 SUMMARY:Garrison Brothers Old Fashioned Workshop
 DTSTART:20270115T000000Z
 DTEND:20270115T020000Z
-DTSTAMP:20261223T133812Z
-UID:7340650d-3a7e-4c64-95f2-244ae1f31cc1
+DTSTAMP:20261224T134659Z
+UID:09a539e9-56f7-4f4a-9d66-e901f0a22b7a
 DESCRIPTION:Discover an exclusive evening of bourbon craftsmanship centere
  d around Garrison Brothers Bourbon and the hotel\\'s private Garrison Brot
  hers Single Barrel Selection. Guests will enjoy a guided exploration of th
@@ -85,8 +85,8 @@ BEGIN:VEVENT
 SUMMARY:Texas Soul Festival
 DTSTART:20261211T230000Z
 DTEND:20261212T033000Z
-DTSTAMP:20261223T133812Z
-UID:2abf1a12-9916-4c21-b296-bf4e3f37b049
+DTSTAMP:20261224T134659Z
+UID:7ed0ef73-82ac-4a68-af96-278422be3042
 DESCRIPTION:Texas has always been a meeting place for sounds\, cultures\, 
  and stories. Texas Soul Festival brings those worlds together for one nigh
  t in the heart of Downtown Dallas. Texas Soul... 
@@ -98,8 +98,8 @@ BEGIN:VEVENT
 SUMMARY:GeO-Deck The Halls: Crafts and Letters to Santa on the GeO-Deck
 DTSTART:20261219T170000Z
 DTEND:20261219T200000Z
-DTSTAMP:20261223T133812Z
-UID:ad26e2a9-c0c5-4033-b5ac-0f7c23de0c60
+DTSTAMP:20261224T134659Z
+UID:3437e12e-ee20-4f30-8d0d-76f546963006
 DESCRIPTION:Take in the breathtaking views from Reunion Tower and celebrat
  e the season with festive fun for the whole family! Enjoy photo opportunit
  ies with the Dallas skyline as your backdrop\, get... 
@@ -115,8 +115,8 @@ BEGIN:VEVENT
 SUMMARY:You’ve Tried Everything – Now Try This (Hint: Meditate!)
 DTSTART:20270102T160000Z
 DTEND:20270102T190000Z
-DTSTAMP:20261223T133812Z
-UID:fc1213c1-1665-4bea-a4c3-0d466623e707
+DTSTAMP:20261224T134659Z
+UID:df24f692-1b58-48cc-9fbe-75e9bce32243
 DESCRIPTION:You’ve read the books\, tried the apps\, and rearranged your
   life\, but a calm and happy mind still feels out of reach. This new year
  \, try something different: train your... 
@@ -132,8 +132,8 @@ BEGIN:VEVENT
 SUMMARY:Pegasus City Holiday Party
 DTSTART:20261223T230000Z
 DTEND:20261224T020000Z
-DTSTAMP:20261223T133812Z
-UID:fc163811-8802-4360-924a-578fcb4a2e1d
+DTSTAMP:20261224T134659Z
+UID:445de530-0893-47da-b9df-6654a9ef0e8c
 DESCRIPTION:Let\\'s party! Join us on Wednesday\, December 23rd for our Pe
  gasus City Holiday Party! We\\'ll have delicious food\, specialty drinks a
  nd drink specials\, raffle giveaways every 30 minutes\, holiday tunes\,...
@@ -149,8 +149,8 @@ BEGIN:VEVENT
 SUMMARY:GeO-Deck The Halls: Crafts and Letters to Santa on the GeO-Deck
 DTSTART:20261219T170000Z
 DTEND:20261219T200000Z
-DTSTAMP:20261223T133812Z
-UID:41da00ba-54e3-437e-b72a-2100a6785448
+DTSTAMP:20261224T134659Z
+UID:fbb6550f-f2fa-4807-aec8-218186023645
 DESCRIPTION:Take in the breathtaking views from Reunion Tower and celebrat
  e the season with festive fun for the whole family! Enjoy photo opportunit
  ies with the Dallas skyline as your backdrop\, get... 
@@ -166,8 +166,8 @@ BEGIN:VEVENT
 SUMMARY:Lone Star NYE 2027 at Reunion Tower
 DTSTART:20270101T053000Z
 DTEND:20270101T063000Z
-DTSTAMP:20261223T133812Z
-UID:872794e3-6f81-4ecb-a750-30cc75891eb9
+DTSTAMP:20261224T134659Z
+UID:358bf4bf-d22c-458d-935d-4132df1a5574
 DESCRIPTION:Reunion Tower\, in collaboration with Hunt Realty Investments
  \, Inc.\, will once again ring in the new year by presenting the eleventh 
  year of the iconic Lone Star NYE at Reunion... 
@@ -182,8 +182,8 @@ BEGIN:VEVENT
 SUMMARY:GeO-Deck The Halls: Crafts and Letters to Santa on the GeO-Deck
 DTSTART:20261212T170000Z
 DTEND:20261212T200000Z
-DTSTAMP:20261223T133812Z
-UID:5666668b-06b1-4343-83d7-1ef8c2979bd1
+DTSTAMP:20261224T134659Z
+UID:bb9cf375-9f6b-45c1-b52a-0b1fe7778f45
 DESCRIPTION:Take in the breathtaking views from Reunion Tower and celebrat
  e the season with festive fun for the whole family! Enjoy photo opportunit
  ies with the Dallas skyline as your backdrop\, get... 
@@ -199,8 +199,8 @@ BEGIN:VEVENT
 SUMMARY:Toy Drive at City Rink
 DTSTART:20261208T090000Z
 DTEND:20261209T085959Z
-DTSTAMP:20261223T133812Z
-UID:b93e8359-645e-448c-80ec-5b180513358d
+DTSTAMP:20261224T134659Z
+UID:bfe17347-7544-4f9c-86c4-845edc24ef28
 DESCRIPTION:Spread a little extra holiday cheer at City Rink with our Holi
  day Toy Drive! Bring a new\, unwrapped toy to donate and help make the sea
  son brighter for children and... 
@@ -215,8 +215,8 @@ BEGIN:VEVENT
 SUMMARY:Toy Drive at City Rink
 DTSTART:20261201T090000Z
 DTEND:20261202T085959Z
-DTSTAMP:20261223T133812Z
-UID:9422bff8-816f-4755-b082-11e914f4e86f
+DTSTAMP:20261224T134659Z
+UID:270afd2c-f0c5-41c6-ba05-3634e79fdb9a
 DESCRIPTION:Spread a little extra holiday cheer at City Rink with our Holi
  day Toy Drive! Bring a new\, unwrapped toy to donate and help make the sea
  son brighter for children and... 
@@ -231,8 +231,8 @@ BEGIN:VEVENT
 SUMMARY:First Dallas Baptist Church Adult & Children Choirs
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
-DTSTAMP:20261223T133812Z
-UID:cfee7b97-8a74-4834-b4c6-0f4c632dec66
+DTSTAMP:20261224T134659Z
+UID:d21a68b5-b1a0-4a74-ae99-749d930acb26
 DESCRIPTION:Celebrate the season with a special holiday performance from t
  he First Dallas Baptist Church Adult & Children Choirs at City Rink! Enjoy
   an afternoon of festive music\, joyful voices\, and... 
@@ -248,8 +248,8 @@ BEGIN:VEVENT
 SUMMARY:Oak Lawn Band Saxophone Ensemble
 DTSTART:20261219T010000Z
 DTEND:20261219T020000Z
-DTSTAMP:20261223T133812Z
-UID:41a19b90-327b-4dce-970a-268a1fcda3d5
+DTSTAMP:20261224T134659Z
+UID:abe1be3f-af6c-425e-8e47-e923ecd7e1d2
 DESCRIPTION:Enjoy the sounds of the season at City Rink with the Oak Lawn 
  Band Saxophone Ensemble! Experience a festive evening of holiday music as 
  the ensemble brings Christmas classics and... 
@@ -264,8 +264,8 @@ BEGIN:VEVENT
 SUMMARY:Light of the World Choir
 DTSTART:20261206T010000Z
 DTEND:20261206T020000Z
-DTSTAMP:20261223T133812Z
-UID:4d37d884-1fb9-4f99-881a-80703355a206
+DTSTAMP:20261224T134659Z
+UID:6e975f90-dc0c-40e3-ae3e-92ccd52cad01
 DESCRIPTION:Enjoy an evening of Christmas music at City Rink with the Ligh
  t of the World Choir! Gather with friends and family for a heartwarming pe
  rformance of holiday favorites and beautiful... 
@@ -280,8 +280,8 @@ BEGIN:VEVENT
 SUMMARY:Photos with Santa
 DTSTART:20261204T000000Z
 DTEND:20261204T020000Z
-DTSTAMP:20261223T133812Z
-UID:6218cf78-aca4-4b6b-bb1d-465025467343
+DTSTAMP:20261224T134659Z
+UID:4fa95ed0-5a7f-438d-b215-9138ccde8bf9
 DESCRIPTION:Make a festive memory with Santa at City Rink! Bring the famil
  y\, snap a holiday photo\, and enjoy a little extra Christmas magic during
   your evening downtown. Santa will be... 
@@ -296,8 +296,8 @@ BEGIN:VEVENT
 SUMMARY:Movies on Ice
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
-DTSTAMP:20261223T133812Z
-UID:728e65c2-eb74-4d3d-9bd2-1014a0cf9042
+DTSTAMP:20261224T134659Z
+UID:93dfaef8-e8f7-4652-bc00-652f7b0e5f5f
 DESCRIPTION:Enjoy a movie night with a holiday twist. Bring the whole fami
  ly to watch holiday classics at Main Street Garden. Watch from the ice rin
  k or get cozy with a... 
@@ -312,8 +312,8 @@ BEGIN:VEVENT
 SUMMARY:Crafts & Letters to Santa
 DTSTART:20261207T230000Z
 DTEND:20261208T020000Z
-DTSTAMP:20261223T133812Z
-UID:93f2287f-df4e-4f22-b88e-6730a37e63f5
+DTSTAMP:20261224T134659Z
+UID:64bb4860-d84c-4a20-b798-f1391034baf5
 DESCRIPTION:
 GEO:32.7808177;-96.7983442
 LOCATION:Main Street Garden\n1902 Main Street\nDallas\, Texas 75201\nUnite
@@ -326,8 +326,8 @@ BEGIN:VEVENT
 SUMMARY:Cheap Skate Mondays
 DTSTART:20261130T090000Z
 DTEND:20261201T085959Z
-DTSTAMP:20261223T133812Z
-UID:b32911cc-aaf7-4738-9f02-89cf525e5240
+DTSTAMP:20261224T134659Z
+UID:97d363f8-e9af-4a85-a822-62433d632e5b
 DESCRIPTION:Our best value! Kick off the week with half-price skating on s
  elect Mondays at City Rink. Skate rental included. 
 GEO:32.7808177;-96.7983442
@@ -341,8 +341,8 @@ BEGIN:VEVENT
 SUMMARY:Mean Dynamics A Cappella
 DTSTART:20261207T010000Z
 DTEND:20261207T020000Z
-DTSTAMP:20261223T133812Z
-UID:bfc4f97d-9700-44d1-adae-d97981b3c68d
+DTSTAMP:20261224T134659Z
+UID:a4cef6b7-726d-4520-b67e-6f8df229bc43
 DESCRIPTION:Enjoy an evening of holiday music at City Rink in Main Street 
  Garden as Mean Dynamics A Cappella\, UNT’s student vocal ensemble\, brin
  gs festive favorites to Downtown Dallas. 
@@ -357,8 +357,8 @@ BEGIN:VEVENT
 SUMMARY:Tamale Weekend
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20261223T133812Z
-UID:ebc5c516-7aba-45b1-a387-fae5589abafb
+DTSTAMP:20261224T134659Z
+UID:bc0dc440-a85c-401e-8fb3-0831a49a5ccd
 DESCRIPTION:December 12–13 – Tamale Weekend Celebrate the flavors and 
  traditions of the season at Tamale Weekend at the Dallas Farmers Market! J
  oin us for a festive weekend featuring 10 local... 
@@ -373,8 +373,8 @@ BEGIN:VEVENT
 SUMMARY:Tamale Weekend
 DTSTART:20261212T150000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261223T133812Z
-UID:c7d11e64-2de0-46b4-8fe6-00738d1c7e2b
+DTSTAMP:20261224T134659Z
+UID:e58544e0-02eb-403a-bd75-c185385beccb
 DESCRIPTION:December 12–13 – Tamale Weekend Celebrate the flavors and 
  traditions of the season at Tamale Weekend at the Dallas Farmers Market! J
  oin us for a festive weekend featuring 10 local... 
@@ -389,8 +389,8 @@ BEGIN:VEVENT
 SUMMARY:DAISE Sweet Spot
 DTSTART:20261205T170000Z
 DTEND:20261205T230000Z
-DTSTAMP:20261223T133812Z
-UID:ba53ebd0-b897-4ddb-ba63-7a6dd3bc009c
+DTSTAMP:20261224T134659Z
+UID:bbe4c502-445d-4e55-9fcf-396c0b6a6ab2
 DESCRIPTION:Join DA​​ISE Beauty in Dallas for an exclusive holiday pop
  -up filled with festive fun\, sweet treats\, sparkle\, and holiday magic! 
  Taking place Saturday\, December 5th\, at AT&T Discovery District’s Sout
@@ -406,8 +406,8 @@ BEGIN:VEVENT
 SUMMARY:Peaceful Through Meditation – A Mini Retreat
 DTSTART:20261205T160000Z
 DTEND:20261205T190000Z
-DTSTAMP:20261223T133812Z
-UID:844fd7c8-06b1-4fa0-9fc3-f2f5de8ff841
+DTSTAMP:20261224T134659Z
+UID:51035169-84e3-44e7-a69f-0cd962b9f5ca
 DESCRIPTION:De-Stressing During The Holiday Season It is worthwhile to tak
  e a moment and step back from everything - to retreat from everything\, in
  wardly and outwardly - and find some peace... 
@@ -423,8 +423,8 @@ BEGIN:VEVENT
 SUMMARY:Prayers for World Peace Inner Calm\, Radiant Joy
 DTSTART:20261224T230000Z
 DTEND:20261225T003000Z
-DTSTAMP:20261223T133812Z
-UID:4c61ca6d-8b6e-4770-8146-ea355108737d
+DTSTAMP:20261224T134659Z
+UID:23c634a9-72f9-4438-bfeb-3c52d697863f
 DESCRIPTION:We are delighted to extend a warm invitation to everyone to jo
  in us for a special evening that includes a guided meditation combined wit
  h Prayers for World Peace. The Buddhist... 
@@ -441,8 +441,8 @@ SUMMARY:Out with the Old\, In with the New: Buddhist Teachings on Imperman
  ence and Alternative New Year’s Gathering
 DTSTART:20270101T000000Z
 DTEND:20270101T030000Z
-DTSTAMP:20261223T133812Z
-UID:2dcb2ddf-85ce-4ae8-bd7e-25054d16a0ef
+DTSTAMP:20261224T134659Z
+UID:408e589d-6ff4-428a-8e01-2507be0878f8
 DESCRIPTION:KMC Texas is offering a meaningful way to spend new year\\'s e
  ve. Gen Kelsang Wangpo will give teachings and guide a meditation on imper
  manence so we can enter the new... 
@@ -458,8 +458,8 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Brunch at Texas Spice
 DTSTART:20261126T170000Z
 DTEND:20261126T200000Z
-DTSTAMP:20261223T133812Z
-UID:ab491ee5-459b-43ac-a2ea-a07bf4df2f40
+DTSTAMP:20261224T134659Z
+UID:1171c39a-3e44-44f5-93a8-5dcce65cb40a
 DESCRIPTION:Gather with loved ones for a Thanksgiving brunch filled with f
  all favorites\, from spatchcocked turkey and oak-smoked beef ribs to fresh
   seafood\, comforting sides\, and seasonal desserts. 
@@ -473,8 +473,8 @@ BEGIN:VEVENT
 SUMMARY:Christmas Day Brunch at Texas Spice
 DTSTART:20261225T170000Z
 DTEND:20261225T200000Z
-DTSTAMP:20261223T133812Z
-UID:812fe05f-88a0-40cf-978d-6443f86488d9
+DTSTAMP:20261224T134659Z
+UID:217d0754-cb97-46a7-8649-0d7af3f272c3
 DESCRIPTION:Celebrate Christmas Day at Texas Spice with a festive holiday 
  brunch featuring seasonal favorites\, decadent desserts and warm Texas hos
  pitality. Gather with family and friends for a relaxed Christmas meal... 
@@ -488,8 +488,8 @@ BEGIN:VEVENT
 SUMMARY:Brunch with Santa at Texas Spice
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
-DTSTAMP:20261223T133812Z
-UID:cab5f964-5733-4771-a3ba-c87f9cdef7c0
+DTSTAMP:20261224T134659Z
+UID:3e630a19-ea91-4571-b87b-80fffcd8556d
 DESCRIPTION:Create lasting holiday memories with a festive brunch at Texas
   Spice featuring seasonal favorites\, warm Texas hospitality and a special
   visit from Santa. Families can enjoy brunch at their own... 
@@ -504,8 +504,8 @@ BEGIN:VEVENT
 SUMMARY:Holiday Hot Chocolate at Omni Dallas Hotel
 DTSTART:20261204T220000Z
 DTEND:20261205T000000Z
-DTSTAMP:20261223T133812Z
-UID:d98c37f8-ee40-4610-8ad9-4243c90627a9
+DTSTAMP:20261224T134659Z
+UID:7f9868fa-657d-45c4-925e-839609c27125
 DESCRIPTION:Warm up the holidays with a festive hot chocolate experience i
  n the Omni Dallas Hotel lobby. Enjoy seasonal flavors\, elevated garnishes
   and holiday cheer while taking in the hotel’s festive... 
@@ -521,8 +521,8 @@ BEGIN:VEVENT
 SUMMARY:Painting with a View: Holiday Edition
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
-DTSTAMP:20261223T133812Z
-UID:2451d340-e2e9-4369-a361-f686d571e32b
+DTSTAMP:20261224T134659Z
+UID:ae816c34-2a74-4121-bf25-8315490591c4
 DESCRIPTION:Celebrate the season with skyline views and a guided holiday-t
  hemed painting experience at Omni Dallas Hotel. Painting with a View: Holi
  day Edition offers a creative and festive night out in... 
@@ -538,8 +538,8 @@ BEGIN:VEVENT
 SUMMARY:Omni Lights Up the Holidays
 DTSTART:20261129T000000Z
 DTEND:20261129T010000Z
-DTSTAMP:20261223T133812Z
-UID:0078aad1-9057-4611-9dfd-d22c88ba519a
+DTSTAMP:20261224T134659Z
+UID:b4dcbb76-f0ad-42e2-a193-7d94cf363cc8
 DESCRIPTION:Celebrate the start of the season beneath the Downtown Dallas 
  skyline at Omni Lights Up the Holidays. Gather on Pegasus Lawn for complim
  entary hot cocoa\, holiday treats and festive entertainment... 
@@ -554,8 +554,8 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Brunch at Fairmont Dallas
 DTSTART:20261126T170000Z
 DTEND:20261126T213000Z
-DTSTAMP:20261223T133812Z
-UID:04cbc685-f6e7-434a-8669-7c2c49bc2cf5
+DTSTAMP:20261224T134659Z
+UID:aeedc18b-0909-4942-9501-3e6435d4dcd5
 DESCRIPTION:This Thanksgiving\, gather with family and friends for an unfo
  rgettable holiday brunch at Fairmont Dallas. Indulge in a lavish culinary 
  experience featuring chef-crafted classics from roasted turkey and rich se
@@ -573,8 +573,8 @@ SUMMARY:Soulful Christmas with The Temptations and Special Guest Tonya Bak
  er
 DTSTART:20261216T013000Z
 DTEND:20261216T033000Z
-DTSTAMP:20261223T133812Z
-UID:ded7857e-5e27-4100-96aa-a623238a7020
+DTSTAMP:20261224T134659Z
+UID:dfd8b9cb-59c8-4f11-b24c-a2c1eea474c4
 DESCRIPTION:For more than six decades\, The Temptations have defined the s
  ound of Motown and become one of the most influential vocal groups in musi
  c history. Known for their signature harmonies\,... 
@@ -590,8 +590,8 @@ BEGIN:VEVENT
 SUMMARY:All Things Equal: The Life and Trials of Ruth Bader Ginsburg
 DTSTART:20270221T020000Z
 DTEND:20270221T040000Z
-DTSTAMP:20261223T133812Z
-UID:46247ce0-96fb-432b-bb6d-7c8a9889731e
+DTSTAMP:20261224T134659Z
+UID:2a24c363-4dfc-408a-9b82-031b01d5462b
 DESCRIPTION:Supreme Court Justice “RBG” welcomes a friend of the famil
  y to her cozy chambers to convey\, over the course of ninety fascinating a
  nd often funny minutes\, a sense of her... 
@@ -607,8 +607,8 @@ BEGIN:VEVENT
 SUMMARY:William Shakespeare’s Romeo + Juliet Film in Concert
 DTSTART:20270225T013000Z
 DTEND:20270225T033000Z
-DTSTAMP:20261223T133812Z
-UID:c1026b2e-c81f-4a34-9a59-8cf9c6ba327c
+DTSTAMP:20261224T134659Z
+UID:aac7e724-2bd8-431e-b432-6c65aa61f05a
 DESCRIPTION:Celebrate the 30th anniversary of Baz Luhrmann’s Romeo + Jul
  iet with a live cinematic concert experience featuring the film on the big
   screen\, a 12-piece ensemble performing the soundtrack and... 
@@ -624,8 +624,8 @@ BEGIN:VEVENT
 SUMMARY:David Foster & Katharine McPhee
 DTSTART:20270510T000000Z
 DTEND:20270510T020000Z
-DTSTAMP:20261223T133812Z
-UID:82d9e8f5-fede-4cca-93b1-e3b714a6df2c
+DTSTAMP:20261224T134659Z
+UID:7547d9b5-7042-4cab-a4a1-0ea452867c72
 DESCRIPTION:16-time Grammy award-winning musician\, songwriter\, and produ
  cer DAVID FOSTER and acclaimed singer\, television and Broadway star\, KAT
  HARINE MCPHEE are bringing their LIVE show on the road. This intimate show
@@ -641,8 +641,8 @@ BEGIN:VEVENT
 SUMMARY:Terminator 2: Judgment Day Live in Concert
 DTSTART:20270501T003000Z
 DTEND:20270501T023000Z
-DTSTAMP:20261223T133812Z
-UID:c4cb7f30-3db4-4e91-a2b9-5a75312a6afc
+DTSTAMP:20261224T134659Z
+UID:7d4f7b38-76e8-4ee2-9d32-025b8fb8416c
 DESCRIPTION:James Cameron’s groundbreaking sequel comes to life with a l
  ive performance of Brad Fiedel’s powerful electronic score\, performed a
  longside the film on the big screen. Featuring unforgettable action\, stun
@@ -659,8 +659,8 @@ BEGIN:VEVENT
 SUMMARY:Lil’ Kim Hard Core Symphony Featuring the Illharmonic Orchestra
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
-DTSTAMP:20261223T133812Z
-UID:364de8a0-2b03-45bb-9c96-8fc6b7a115bf
+DTSTAMP:20261224T134659Z
+UID:f12b162c-207d-4f7b-9894-18cf381181a6
 DESCRIPTION:Lil\\' Kim brings her platinum debut album Hard Core to life i
  n a full orchestral performance with the Illharmonic Orchestra\, blending 
  raw hip hop energy with live symphonic sound and... 
@@ -677,8 +677,8 @@ SUMMARY:You’ve Still Got A Friend: A Musical Tribute to The Lives & Frie
  ndship of Carole King & James Taylor
 DTSTART:20270326T003000Z
 DTEND:20270326T023000Z
-DTSTAMP:20261223T133812Z
-UID:72f377f7-bdcd-4dad-8c34-f71bd698ad3e
+DTSTAMP:20261224T134659Z
+UID:34ed9aa0-c51d-4dc3-aed3-2bff86332df8
 DESCRIPTION:This concert event weaves together iconic songs and heartfelt 
  performances with the stories behind the music that celebrates the friends
  hip and collaboration of Carole King and James Taylor. This nostalgic\,...
@@ -695,8 +695,8 @@ BEGIN:VEVENT
 SUMMARY:Asian Street Food Night Market Festival + Pattaya Fest
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270421
-DTSTAMP:20261223T133812Z
-UID:c6b16aba-8b3a-44fa-9b03-9c57261af2d1
+DTSTAMP:20261224T134659Z
+UID:2e2f14c8-0110-43ad-a79b-891430bc8643
 DESCRIPTION:The Asian Street Food Night Market Festival + Pattaya Fest bri
  ngs the excitement of Asia\\'s legendary night markets to life with an inc
  redible combination of authentic street food\, cultural performances\,... 
@@ -712,8 +712,8 @@ BEGIN:VEVENT
 SUMMARY:The Who’s Tommy
 DTSTART:20270604T003000Z
 DTEND:20270604T023000Z
-DTSTAMP:20261223T133812Z
-UID:24ad2637-cce6-414f-9061-37360459cd18
+DTSTAMP:20261224T134659Z
+UID:0dddc7b5-e924-430b-a771-6029af1b3410
 DESCRIPTION:THE WHO’S TOMMY returns in a dazzling all‑new production o
  f the groundbreaking rock opera that changed music and theater forever. Fe
  aturing unforgettable anthems like “Pinball Wizard” and “See Me\, Fe
@@ -729,8 +729,8 @@ BEGIN:VEVENT
 SUMMARY:Come Tea Us x Harwood Tavern: Sip & Create Social Series
 DTSTART:20261216T230000Z
 DTEND:20261217T010000Z
-DTSTAMP:20261223T133812Z
-UID:d865e410-acdf-4e6f-86d6-fd394a676805
+DTSTAMP:20261224T134659Z
+UID:71100c57-cbed-44bb-92c0-686e851a9a38
 DESCRIPTION:The Sip & Create Social Series is a monthly interactive experi
  ence bringing together creativity\, connection\, and a little midweek fun 
  in the heart of Dallas. Designed as a midweek reset\,... 
@@ -743,8 +743,8 @@ BEGIN:VEVENT
 SUMMARY:Blitzen’s Holiday Bar at Omni Dallas Hotel
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261223T133812Z
-UID:2a7e0c99-2ebd-4c33-ba87-3c320148439b
+DTSTAMP:20261224T134659Z
+UID:955bff0f-68d5-4e74-a5a2-6792f42260f0
 DESCRIPTION:Step into Dallas’ most festive holiday pop-up at Blitzen’s
   Holiday Bar. Hops & Hens transforms into an immersive Christmas escape fi
  lled with twinkling lights\, over-the-top décor\, seasonal cocktails and 
@@ -761,8 +761,8 @@ BEGIN:VEVENT
 SUMMARY:TITAS/DANCE UNBOUND Presents  PHILADANCO!
 DTSTART:20270509T003000Z
 DTEND:20270509T023000Z
-DTSTAMP:20261223T133812Z
-UID:183d219b-893e-4f08-a7e1-cb393099aac4
+DTSTAMP:20261224T134659Z
+UID:b3cb01d5-8735-4f58-b06d-924dfa2019b2
 DESCRIPTION:Founded in 1970 by the remarkable Joan Myers Brown\, The Phila
  delphia Dance Company (PHILADANCO!) has grown from a bold idea into one of
   the most respected dance companies in the... 
@@ -778,8 +778,8 @@ BEGIN:VEVENT
 SUMMARY:Holidays with the Turtle Creek Chorale
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
-DTSTAMP:20261223T133812Z
-UID:eb51d5c9-f930-49eb-847e-ed6bea945b4c
+DTSTAMP:20261224T134659Z
+UID:5a107a34-4d8e-47d0-ac67-42296cc55b51
 DESCRIPTION:This December\, the Turtle Creek Chorale invites audiences to 
  celebrate the holiday season with one of North Texas\\' most beloved tradi
  tions. Now in its 46th year\, the annual holiday concert... 
@@ -795,8 +795,8 @@ BEGIN:VEVENT
 SUMMARY:Holidays with the Turtle Creek Chorale
 DTSTART:20261211T013000Z
 DTEND:20261211T033000Z
-DTSTAMP:20261223T133812Z
-UID:bd72e08b-ed99-4028-bdaa-0a4d7de97bd2
+DTSTAMP:20261224T134659Z
+UID:f66e7b40-e8bf-4790-9a53-2c792cd47ffb
 DESCRIPTION:This December\, the Turtle Creek Chorale invites audiences to 
  celebrate the holiday season with one of North Texas\\' most beloved tradi
  tions. Now in its 46th year\, the annual holiday concert... 
@@ -809,8 +809,8 @@ BEGIN:VEVENT
 SUMMARY:TITAS/DANCE UNBOUND Presents  STEP AFRIKA!
 DTSTART:20270116T013000Z
 DTEND:20270116T033000Z
-DTSTAMP:20261223T133812Z
-UID:4a964c35-9686-4a4f-b278-5b0d3f462647
+DTSTAMP:20261224T134659Z
+UID:6242ae52-5c7c-4643-9e18-788158d4f2b5
 DESCRIPTION:Irresistibly joyful\, tightly synchronized\, and completely in
  genious\, Step Afrika! always brings the house down\, and The Evolution To
  ur is coming to TITAS! As the first professional company devoted to the...
@@ -827,8 +827,8 @@ BEGIN:VEVENT
 SUMMARY:Thanksgiving Day Offerings
 DTSTART:20261126T090000Z
 DTEND:20261127T085959Z
-DTSTAMP:20261223T133812Z
-UID:cd922c60-e61d-4951-b708-e04fd4483921
+DTSTAMP:20261224T134659Z
+UID:56387579-8aac-4f45-9688-bfb3ec9d051c
 DESCRIPTION:Gather and give thanks at JW Steakhouse with two harvest-inspi
  red dining experiences. Enjoy a festive Thanksgiving Brunch featuring the 
  rich flavors of the season\, or gather with family and friends... 
@@ -840,8 +840,8 @@ BEGIN:VEVENT
 SUMMARY:Twilight in Concert
 DTSTART:20270122T013000Z
 DTEND:20270122T033000Z
-DTSTAMP:20261223T133812Z
-UID:4a8099e6-c136-482a-968b-925ffd4eeb28
+DTSTAMP:20261224T134659Z
+UID:a4edf874-0865-4a71-8b1c-123f3d3becd8
 DESCRIPTION:Experience Twilight (2008) like never before with Twilight in 
  Concert\, a live-to-film event featuring a 12-piece ensemble performing th
  e iconic score alongside the film\, illuminated by over a thousand candles
@@ -857,8 +857,8 @@ BEGIN:VEVENT
 SUMMARY:North Texas Kindness Week Festival Nov. 7
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:26261109
-DTSTAMP:20261223T133812Z
-UID:fd01c492-644b-470f-8a16-787fc2c5d830
+DTSTAMP:20261224T134659Z
+UID:ce9043f8-6398-4444-96e3-e136978e60c2
 DESCRIPTION:Celebrate kindness with a free\, family-friendly day of music
  \, dance\, food and community connection in the Dallas Arts District. The 
  North Texas Kindness Festival kicks off North Texas Kindness Week\,... 
@@ -874,8 +874,8 @@ BEGIN:VEVENT
 SUMMARY:The Who’s Tommy
 DTSTART:20270605T003000Z
 DTEND:20270605T023000Z
-DTSTAMP:20261223T133812Z
-UID:c24238b8-55f7-467c-b09f-2b558d340d0f
+DTSTAMP:20261224T134659Z
+UID:d353df09-1e54-494b-a453-288a71de7c5e
 DESCRIPTION:THE WHO’S TOMMY returns in a dazzling all‑new production o
  f the groundbreaking rock opera that changed music and theater forever. Fe
  aturing unforgettable anthems like “Pinball Wizard” and “See Me\, Fe
@@ -891,8 +891,8 @@ BEGIN:VEVENT
 SUMMARY:TITAS/DANCE UNBOUND Presents  ALONZO KING LINES BALLET
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
-DTSTAMP:20261223T133812Z
-UID:407880de-a240-4c27-bbe7-b8e3bcff9733
+DTSTAMP:20261224T134659Z
+UID:f5ec91cb-05a0-4fe7-a542-2dcf6aaf08d7
 DESCRIPTION:Stunning. Breathtaking. Pure Magic. This is the visceral react
  ion that defines an Alonzo King LINES Ballet performance. If you’re look
  ing for a powerful\, sophisticated alternative to the traditional holiday 
@@ -910,8 +910,8 @@ SUMMARY:Pulitzer on the Road: Prize-Winning Works That Inform\, Empower &
  Inspire
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261223T133812Z
-UID:a812a563-1c19-4863-9a0b-f01aee7f22c7
+DTSTAMP:20261224T134659Z
+UID:167192c5-5c02-40e9-8a01-ec8ea1803ede
 DESCRIPTION:The Pulitzer Prizes and American Library Association are bring
  ing Pulitzer on the Road to the Dallas Public Library’s J. Erik Jonsson 
  Central Library this fall. Opening October 24\, the traveling... 
@@ -927,8 +927,8 @@ BEGIN:VEVENT
 SUMMARY:Girls Just Want To Have Brunch
 DTSTART:20261128T160000Z
 DTEND:20261128T210000Z
-DTSTAMP:20261223T133812Z
-UID:df247d1d-06ff-49d3-8d73-f7ac3c7c5807
+DTSTAMP:20261224T134659Z
+UID:dc620c15-f2ef-4f95-ab54-6fa97829daf8
 DESCRIPTION:Grab your friends and sing your hearts out as our DJ spins you
  r favorite throwbacks and sing-along hits all brunch long! 
 LOCATION:The Hampton Social\n1520 Main Street\nDallas\, Texas 75201\nUnite
@@ -940,8 +940,8 @@ BEGIN:VEVENT
 SUMMARY:Dealing with Anger\, Attachment and Craving
 DTSTART:20261208T010000Z
 DTEND:20261208T023000Z
-DTSTAMP:20261223T133812Z
-UID:f3f6d1a6-4ad5-4578-b50f-970b2448d0e6
+DTSTAMP:20261224T134659Z
+UID:376d46dc-f736-43e4-92ad-16539e8c4d9a
 DESCRIPTION:A monthly series about how meditation opens the path to overco
  me our deepest suffering. Anger and attachment are two very dangerous mind
  s. Allowing this pair of deluded minds to arise... 
@@ -957,8 +957,8 @@ BEGIN:VEVENT
 SUMMARY:Richard Thomas in Mark Twain Tonight!
 DTSTART:20270428T003000Z
 DTEND:20270428T023000Z
-DTSTAMP:20261223T133812Z
-UID:ff0eac9c-31ab-411f-9dce-f3b47dff0a88
+DTSTAMP:20261224T134659Z
+UID:4ff4ed19-bb4c-46ff-9d0d-01d6c7c5dde7
 DESCRIPTION:Emmy-Award® winning Actor Richard Thomas brings to life “th
  e nation’s one true comic genius” (The New York Times) in Mark Twain T
  onight!\, written and originally performed by Hal Holbrook. Join... 
@@ -973,8 +973,8 @@ BEGIN:VEVENT
 SUMMARY:Pop\, Fizz\, Clink! – Post Cards From Rio
 DTSTART:20270423T153000Z
 DTEND:20270423T173000Z
-DTSTAMP:20261223T133812Z
-UID:29a95f00-7e0e-468d-b56a-ad1d87907e6a
+DTSTAMP:20261224T134659Z
+UID:ae38fce4-9fd8-432c-81dd-3a6294c02aea
 DESCRIPTION:Mark your calendars\, Ascend Dallas’ signature luxury bubbly
   brunch\, “Pop\, Fizz\, Clink! - Post Cards From Rio\,” returns for it
  s 6th annual celebration on April 23\, 2027 at the Omni... 
@@ -989,8 +989,8 @@ BEGIN:VEVENT
 SUMMARY:TITAS/DANCE UNBOUND Presents  YUE YIN DANCE COMPANY
 DTSTART:20270403T003000Z
 DTEND:20270403T023000Z
-DTSTAMP:20261223T133812Z
-UID:d30e697a-5a65-4d24-b319-1c9cc1751d76
+DTSTAMP:20261224T134659Z
+UID:250664fb-05b3-4105-819f-7fdf86797338
 DESCRIPTION:Every season\, TITAS takes a close look at the international t
  ouring scene to see which artists are emerging with something truly distin
  ctive. This year\, that company is YUE YIN Dance... 
@@ -1006,8 +1006,8 @@ BEGIN:VEVENT
 SUMMARY:Shucked
 DTSTART:20270320T003000Z
 DTEND:20270320T023000Z
-DTSTAMP:20261223T133812Z
-UID:3b316e63-8757-4073-9d49-36db348c210b
+DTSTAMP:20261224T134659Z
+UID:01c1646c-c1ff-48a0-8468-e6b287cf66e8
 DESCRIPTION:Maizy and Beau are getting hitched\, when the corn that protec
  ts their small community starts to die. The town needs answers. But who wi
  ll dare to venture beyond the borders... 
@@ -1022,8 +1022,8 @@ BEGIN:VEVENT
 SUMMARY:THE LONE STAR VOCAL COMPETITION
 DTSTART:20270313T013000Z
 DTEND:20270313T033000Z
-DTSTAMP:20261223T133812Z
-UID:044e2a39-4c1c-42e7-b3f3-9355f21ad4c7
+DTSTAMP:20261224T134659Z
+UID:f5094394-d38f-44f7-bf5e-4123407bb7c7
 DESCRIPTION:Witness dreams come true as vocal talents from across Texas co
  nverge on the Winspear stage—and win cash prizes! Singers compete for th
  e opportunity to dazzle our judges and win the... 
@@ -1038,8 +1038,8 @@ BEGIN:VEVENT
 SUMMARY:LOHENGRIN
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261223T133812Z
-UID:e824d777-8425-4117-9907-2e71c780fe6b
+DTSTAMP:20261224T134659Z
+UID:3239490e-759c-4f91-9637-cf63d40d934e
 DESCRIPTION:Wagner returns to Dallas in this stunning season finale with o
  ne of opera’s biggest stories! Accused of her brother’s murder\, Elsa 
  prays for a way to prove her innocence. In... 
@@ -1054,8 +1054,8 @@ BEGIN:VEVENT
 SUMMARY:TITAS/DANCE UNBOUND Presents  SOCIAL TANGO PROJECT
 DTSTART:20270227T013000Z
 DTEND:20270227T033000Z
-DTSTAMP:20261223T133812Z
-UID:fbceb359-631c-4afa-b4a8-d6e2d8b23643
+DTSTAMP:20261224T134659Z
+UID:b5fa1c88-4b8e-4b8f-a54a-8dfff6c1adeb
 DESCRIPTION:Tango is enjoying a surge of popularity around the world. As P
  amela Tatge of Jacob’s Pillow puts it\, “ is a dazzling performance th
  at showcases … talented Argentinian artists and... 
@@ -1071,8 +1071,8 @@ BEGIN:VEVENT
 SUMMARY:Marvel Studios’ Black Panther in Concert
 DTSTART:20270218T013000Z
 DTEND:20270218T033000Z
-DTSTAMP:20261223T133812Z
-UID:9e7871d4-592e-4417-a311-31c59978c2fb
+DTSTAMP:20261224T134659Z
+UID:4887d302-24fc-40bc-b77e-be6b2b7029c0
 DESCRIPTION:Marvel Studios\, Disney Concerts and AMP Worldwide present Mar
  vel Studios’ Black Panther in Concert the North American Tour featuring 
  a screening of the groundbreaking film electrified by live performances fr
@@ -1089,8 +1089,8 @@ BEGIN:VEVENT
 SUMMARY:TURANDOT
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261223T133812Z
-UID:595e6e0c-8c3d-4ccf-b2b3-6ef043872d63
+DTSTAMP:20261224T134659Z
+UID:06729cd0-fb2a-4f88-8602-75d90e2b63c9
 DESCRIPTION:To win the hand of Princess Turandot\, a suitor must solve thr
  ee riddles\; failure to do so means death. No man seems up to the challeng
  e until an unknown prince... 
@@ -1105,8 +1105,8 @@ BEGIN:VEVENT
 SUMMARY:TITAS/DANCE UNBOUND Presents  ALAN LAKE FACTORI(E)
 DTSTART:20270206T013000Z
 DTEND:20270206T033000Z
-DTSTAMP:20261223T133812Z
-UID:70ced70b-e80a-418f-8fac-41e079a7c53a
+DTSTAMP:20261224T134659Z
+UID:89783014-f45e-48d4-869d-c994d522267f
 DESCRIPTION:Alan Lake Factori(e) returns to Dallas with another remarkable
   work that dives into myth\, perception\, and the many ways we interpret t
  he world around us. Dallas audiences first experienced Alan... 
@@ -1122,8 +1122,8 @@ BEGIN:VEVENT
 SUMMARY:Menopause the Musical
 DTSTART:20270206T013000Z
 DTEND:20270206T033000Z
-DTSTAMP:20261223T133812Z
-UID:6e698a2f-be47-43da-a2ee-6e22c4d96704
+DTSTAMP:20261224T134659Z
+UID:3cdec839-4fce-4a07-ac42-087517f0ebf7
 DESCRIPTION:Menopause The Musical® – Join the party in celebrating two 
  decades of laughter & sisterhood! Four women at a lingerie sale have nothi
  ng in common but a black lace bra... 
@@ -1137,8 +1137,8 @@ BEGIN:VEVENT
 SUMMARY:TITUS FAMILY RECITAL SERIES: CHRISTIANE KARG
 DTSTART:20270131T200000Z
 DTEND:20270131T220000Z
-DTSTAMP:20261223T133812Z
-UID:7595c772-386f-4b33-94c8-09bcaa7381f0
+DTSTAMP:20261224T134659Z
+UID:b1fb7fbd-8853-43a3-9b93-607203e53a60
 DESCRIPTION:German soprano Christiane Karg is a regular guest on the inter
  national stage\, be it in leading roles at the Metropolitan Opera\, Paris 
  Opera\, or La Scala\; as a soloist alongside... 
@@ -1154,8 +1154,8 @@ BEGIN:VEVENT
 SUMMARY:HART INSTITUTE FOR WOMEN CONDUCTORS SHOWCASE CONCERT
 DTSTART:20270131T013000Z
 DTEND:20270131T033000Z
-DTSTAMP:20261223T133812Z
-UID:e5703d70-fd4c-4e0d-a8ef-b7056e91bafb
+DTSTAMP:20261224T134659Z
+UID:01883102-0b19-4baa-9775-1faf1b19c577
 DESCRIPTION:To address gender imbalance on opera podiums\, TDO launched Th
  e Linda and Mitch Hart Institute for Women Conductors\, the only program o
  f its kind\, to train women conductors in 2015.... 
@@ -1171,8 +1171,8 @@ BEGIN:VEVENT
 SUMMARY:Winter Nights With Matteo Bocelli
 DTSTART:20261215T013000Z
 DTEND:20261215T033000Z
-DTSTAMP:20261223T133812Z
-UID:abe8615d-f3bd-40bd-9b6e-3b875fac00fe
+DTSTAMP:20261224T134659Z
+UID:a6e93de4-8647-4d19-837f-4890e297fef0
 DESCRIPTION:Matteo Bocelli\, the internationally acclaimed singer-songwrit
  er and son of Andrea Bocelli\, is forging his own path with a captivating 
  blend of classical heritage and contemporary romance\, enchanting audience
@@ -1186,10 +1186,10 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="WINSPEAR OPERA HOUSE":geo:3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CultureMap City Rink | Main Street Garden
-DTSTART:20261123T160000Z
-DTEND:20261124T040000Z
-DTSTAMP:20261223T133812Z
-UID:72bb6947-9ec1-43b5-baff-fd242fa0e9ca
+DTSTART:20261124T160000Z
+DTEND:20261125T040000Z
+DTSTAMP:20261224T134659Z
+UID:0331db23-607a-43ed-8718-567777a6630d
 DESCRIPTION:The CultureMap City Rink at Main Street Garden presented by Fo
  ssil returns for another magical holiday season in Downtown Dallas. Main S
  treet Garden will once again be transformed into a... 
@@ -1197,7 +1197,7 @@ GEO:32.7808177;-96.7983442
 LOCATION:Main Street Garden\n1902 Main Street\nDallas\, Texas 75201\nUnite
  d States
 URL:https://downtowndallas.com/event/culturemap-city-rink-main-street-gard
- en-2/2026-11-23/
+ en-2/2026-11-24/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="MAIN STREET GARDEN":geo:32.
  7808177,-96.7983442
 END:VEVENT
@@ -1205,8 +1205,8 @@ BEGIN:VEVENT
 SUMMARY:CultureMap City Rink | Main Street Garden
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261223T133812Z
-UID:db328131-55b8-4d96-a399-12b89cff7772
+DTSTAMP:20261224T134659Z
+UID:e9631d30-fbdb-4fe4-b5ea-badd822bfd88
 DESCRIPTION:The CultureMap City Rink at Main Street Garden presented by Fo
  ssil returns for another magical holiday season in Downtown Dallas. Main S
  treet Garden will once again be transformed into a... 
@@ -1222,8 +1222,8 @@ BEGIN:VEVENT
 SUMMARY:An Evening with Peter Billingsley and A Christmas Story
 DTSTART:20261213T230000Z
 DTEND:20261214T030000Z
-DTSTAMP:20261223T133812Z
-UID:2cdc6a4d-3710-4ac5-9402-5e2d89faef6d
+DTSTAMP:20261224T134659Z
+UID:97a2adf1-b334-49b1-9e3d-057cefa195ff
 DESCRIPTION:Celebrate the holiday season with an unforgettable evening fea
  turing a screening of the beloved classic “A Christmas Story” followed
   by a moderated interview and audience Q&A from its iconic star... 
@@ -1239,8 +1239,8 @@ BEGIN:VEVENT
 SUMMARY:Love Actually in Concert
 DTSTART:20261227T013000Z
 DTEND:20261227T033000Z
-DTSTAMP:20261223T133812Z
-UID:aa718e5b-9d13-4aef-bd60-a3826f2d1c08
+DTSTAMP:20261224T134659Z
+UID:0422775e-b513-4b87-996e-e57329bc0fca
 DESCRIPTION:Fall in love with the holidays all over again at LOVE ACTUALLY
   IN CONCERT! As the beloved film plays in its entirety on a full-size scre
  en\, a live orchestra performs... 
@@ -1255,8 +1255,8 @@ BEGIN:VEVENT
 SUMMARY:Cirque Musica: Holiday Wonderland
 DTSTART:20261222T013000Z
 DTEND:20261222T033000Z
-DTSTAMP:20261223T133812Z
-UID:6e747f44-6107-4c6c-91a5-4ccce44e508e
+DTSTAMP:20261224T134659Z
+UID:60ac721f-2c50-49bd-9195-64a109eaae93
 DESCRIPTION:This holiday season\, follow our heroes as they are transporte
  d into a dazzling winter wonderland where time seems to stand still. With 
  each daring act\, they grow younger\, rediscovering the... 
@@ -1272,8 +1272,8 @@ BEGIN:VEVENT
 SUMMARY:Golden Hoopers
 DTSTART:20261128T200000Z
 DTEND:20261128T213000Z
-DTSTAMP:20261223T133812Z
-UID:d6ab1788-f8f3-4cf6-8246-42cbd109c6ad
+DTSTAMP:20261224T134659Z
+UID:543243b9-3380-4207-a847-0e3233af0ec1
 DESCRIPTION:The Golden Hoopers gather every Saturday from 2:00-3:30 p.m. a
  t the T. Boone Pickens YMCA for casual basketball and good company. Whethe
  r you\\'re making your first shot or your hundredth\,... 
@@ -1282,10 +1282,10 @@ URL:https://downtowndallas.com/event/golden-hoopers/2026-11-28/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Soccer: More Than a Game Exhibit
-DTSTART:20261122T090000Z
-DTEND:20261123T085959Z
-DTSTAMP:20261223T133812Z
-UID:dff8c409-c3b4-4217-9c79-a27ed45b7a26
+DTSTART:20261123T090000Z
+DTEND:20261124T085959Z
+DTSTAMP:20261224T134659Z
+UID:e3fab54f-769d-467c-a12e-b4d6dda64ed8
 DESCRIPTION:Soccer: More Than a Game has been extended through January 4\,
   2027! Due to popular demand\, the Perot Museum\\'s interactive exhibition
   is giving visitors even more time to experience the... 
@@ -1293,7 +1293,7 @@ GEO:32.786951;-96.8065993
 LOCATION:Perot Museum of Nature and Science\n2201 North Field Street\nDall
  as\, Texas 75201\nUnited States
 URL:https://downtowndallas.com/event/soccer-more-than-a-game-exhibit/2026-
- 11-22/
+ 11-23/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="PEROT MUSEUM OF NATURE AND 
  SCIENCE":geo:32.786951,-96.8065993
 END:VEVENT
@@ -1301,8 +1301,8 @@ BEGIN:VEVENT
 SUMMARY:A Drag Queen Christmas
 DTSTART:20261221T013000Z
 DTEND:20261221T033000Z
-DTSTAMP:20261223T133812Z
-UID:c60a53f9-33ea-4cda-ac45-535fbbf77e42
+DTSTAMP:20261224T134659Z
+UID:635721b3-6ac2-462b-856e-67595f924678
 DESCRIPTION:PLEASE NOTE: This event is 18+ only. All patrons must present 
  valid ID for entry. Anyone 17 years or younger will not be allowed entry. 
  Murray & Peter Present “A... 
@@ -1317,8 +1317,8 @@ BEGIN:VEVENT
 SUMMARY:Astonished Magic Show
 DTSTART:20261218T010000Z
 DTEND:20261218T020000Z
-DTSTAMP:20261223T133812Z
-UID:758993ce-a279-4d1d-ba22-4b051ce54d43
+DTSTAMP:20261224T134659Z
+UID:84516aaf-50a8-4d0a-b17b-8ae67ecfab77
 DESCRIPTION:Prepare to be amazed during Astonished\, an intimate 60-minute
   magic experience by mentalist Brice Harney. Hosted at Omni Dallas\, this 
  upscale evening combines mind-reading\, sleight of hand\, and a touch... 
@@ -1331,22 +1331,22 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="OMNI DALLAS HOTEL":geo:32.7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hospitality & Heroes Night
-DTSTART:20261122T090000Z
-DTEND:20261123T085959Z
-DTSTAMP:20261223T133812Z
-UID:1b444158-209b-4acb-8945-78f47823b5cd
+DTSTART:20261129T090000Z
+DTEND:20261130T085959Z
+DTSTAMP:20261224T134659Z
+UID:80b9af05-d8f5-4f52-bcfd-b41037f5618d
 DESCRIPTION:Every Sunday we’re closing out the week by celebrating the p
  eople who keep our city moving and our community vibrant. Every Sunday\, w
  e invite all Hospitality Professionals and First Responders... 
 LOCATION:Luna Roja\n1525 Elm Street\nDallas\, Texas 75201\nUnited States
-URL:https://downtowndallas.com/event/hospitality-heroes-night/2026-11-22/
+URL:https://downtowndallas.com/event/hospitality-heroes-night/2026-11-29/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wine Down Wednesday at Pegasus Pizza
 DTSTART:20261125T220000Z
 DTEND:20261126T010000Z
-DTSTAMP:20261223T133812Z
-UID:ab77e2b6-e3d9-4d37-a104-42835aba1bd0
+DTSTAMP:20261224T134659Z
+UID:3fd90946-e227-45d8-8fc8-5f1e9bef905d
 DESCRIPTION:Join us every Wednesday from 4pm - 7pm! Unwind midweek with Wi
  ne Down Wednesday at Pegasus Pizza. It’s the perfect excuse to slow down
  \, relax\, and enjoy happy hour with... 
@@ -1362,8 +1362,8 @@ BEGIN:VEVENT
 SUMMARY:Outlander in Concert Echoes Through the Highlands
 DTSTART:20261126T013000Z
 DTEND:20261126T030000Z
-DTSTAMP:20261223T133812Z
-UID:6dba326f-08d8-4802-94bc-3ec7aabeef2f
+DTSTAMP:20261224T134659Z
+UID:5fdb603f-5f30-4a92-8006-9cc7490c32cb
 DESCRIPTION:Experience the official “Outlander” in-concert event! A li
  ve orchestra performs Bear McCreary’s acclaimed score\, curated by showr
  unner Matthew B. Roberts\, while highlights from eight seasons illuminate 
@@ -1380,8 +1380,8 @@ BEGIN:VEVENT
 SUMMARY:Happy Hour at Wild Bill’s Western Store
 DTSTART:20261129T180000Z
 DTEND:20261130T000000Z
-DTSTAMP:20261223T133812Z
-UID:f097af25-1e95-4fa5-90d1-d093c158ca31
+DTSTAMP:20261224T134659Z
+UID:28a17bad-44fe-4a3f-a23e-091022f5f63a
 DESCRIPTION:Every hour is happy hour at Wild Bill’s Western Store! Stop 
  in 7 days a week and enjoy a complimentary beverage on us — featuring TX
   bourbon\, beer\, wine\, and... 
@@ -1394,8 +1394,8 @@ BEGIN:VEVENT
 SUMMARY:Happy Hour at Wild Bill’s Western Store
 DTSTART:20261126T163000Z
 DTEND:20261127T020000Z
-DTSTAMP:20261223T133812Z
-UID:b642f1b6-c8f2-445c-86b1-17f794923fde
+DTSTAMP:20261224T134659Z
+UID:c59d3395-bc81-4fb1-9124-0ca634b6491c
 DESCRIPTION:Every hour is happy hour at Wild Bill’s Western Store! Stop 
  in 7 days a week and enjoy a complimentary beverage on us — featuring TX
   bourbon\, beer\, wine\, and... 
@@ -1408,8 +1408,8 @@ BEGIN:VEVENT
 SUMMARY:Taco Tuesday at Cafe Herrera
 DTSTART:20261124T220000Z
 DTEND:20261125T010000Z
-DTSTAMP:20261223T133812Z
-UID:4cf3c292-cb8c-4b3f-b719-2e607e20b74a
+DTSTAMP:20261224T134659Z
+UID:042a8f6b-399d-4f44-bef3-f0fd81b81619
 DESCRIPTION:Savor the spirit of Taco Tuesday at Café Herrera\, where bold
   flavors meet warm hospitality. Enjoy freshly crafted tacos and vibrant ha
  ppy hour selections in the heart of Omni Dallas.... 
@@ -1422,8 +1422,8 @@ BEGIN:VEVENT
 SUMMARY:Locals Night at Rodeo Bar
 DTSTART:20261129T170000Z
 DTEND:20261130T050000Z
-DTSTAMP:20261223T133812Z
-UID:2cc41557-f4e4-4292-872e-2c9018d7b52a
+DTSTAMP:20261224T134659Z
+UID:70d67ccb-cd7a-4ba7-94da-9971a1db9db6
 DESCRIPTION:Ladies Night every Wednesday at Rodeo Bar. Enjoy $5 margaritas
   and throwback hits from a 90s dance DJ. Ladies\, it’s your night! 
 GEO:32.7800411;-96.7997282
@@ -1437,8 +1437,8 @@ BEGIN:VEVENT
 SUMMARY:Tiles and Teas: Mahjong Afternoon Tea at The Conservatory
 DTSTART:20261128T180000Z
 DTEND:20261128T220000Z
-DTSTAMP:20261223T133812Z
-UID:2c691394-697b-4ea0-9506-99e76c7890b4
+DTSTAMP:20261224T134659Z
+UID:b24711fb-6bbd-49fb-8ec8-924c4c3512b8
 DESCRIPTION:Join us for Mahjong Afternoon Tea at The Conservatory at Hotel
   Crescent Court\, hosted in partnership with Alyson Bell and The Mahjong L
  ine Tiles and Teas: Mahjong Afternoon Tea at... 
@@ -1454,8 +1454,8 @@ BEGIN:VEVENT
 SUMMARY:Wild Salsa Taco Tuesday
 DTSTART:20261124T170000Z
 DTEND:20261125T040000Z
-DTSTAMP:20261223T133812Z
-UID:7892d745-4baf-4432-90cb-b93a2370baec
+DTSTAMP:20261224T134659Z
+UID:5ec16629-317d-4bdd-a82f-17e8d98348a7
 DESCRIPTION:Come join us for Taco Tuesday. Enjoy our taco and drink specia
  ls all day long. From 11am to 10pm. 1800 Main Street 
 GEO:32.7810331;-96.7960457
@@ -1466,15 +1466,15 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="WILD SALSA":geo:32.7810331,
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wild Salsa Wild Hour
-DTSTART:20261123T220000Z
-DTEND:20261124T000000Z
-DTSTAMP:20261223T133812Z
-UID:08610e3a-fda3-4597-8902-04044ec7a9c5
+DTSTART:20261124T220000Z
+DTEND:20261125T000000Z
+DTSTAMP:20261224T134659Z
+UID:6c67de5c-cacb-4021-b529-7d8038e51a60
 DESCRIPTION:Come join us for Wild Hour. Every day from 4pm to 6pm. 1/2 pri
  ced appetizers and drink specials. 1800 Main Street. Closed on Sundays. 
 GEO:32.7810331;-96.7960457
 LOCATION:Wild Salsa\n1800 Main St.\nDallas\, Texas 75201\nUnited States
-URL:https://downtowndallas.com/event/wild-salsa-wild-hour/2026-11-23/
+URL:https://downtowndallas.com/event/wild-salsa-wild-hour/2026-11-24/
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="WILD SALSA":geo:32.7810331,
  -96.7960457
 END:VEVENT
@@ -1482,8 +1482,8 @@ BEGIN:VEVENT
 SUMMARY:Industry Night at Rodeo Bar
 DTSTART:20261123T220000Z
 DTEND:20261124T055900Z
-DTSTAMP:20261223T133812Z
-UID:d1f32217-dbff-4731-9c6a-5a67b16100f9
+DTSTAMP:20261224T134659Z
+UID:ac51e8c3-4150-45a1-aec5-3980f60cb6dd
 DESCRIPTION:This ain’t our first rodeo\, and we know it’s not yours ei
  ther. So industry legends\, bar maidens\, and gents clock out and join us 
  for a bite. Every Monday... 
